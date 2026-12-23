@@ -102,7 +102,7 @@ Referenced NuGet packages retain their own licenses. No employer code or data is
 
 `python scripts/verify_evidence.py` independently recalculates every recorded summary,
 checks matching outputs and raw-counter deltas, and verifies the file/source manifest.
-CI restores locked dependencies, builds the C# harness and runs that verifier on Linux.
+The disabled Linux workflow defines the locked restore, C# build and verifier steps.
 It does **not** run LocalDB or produce new SQL timing observations. The recorded SQL
 experiment and separate query-scoped check were executed on the documented Windows host.
 
