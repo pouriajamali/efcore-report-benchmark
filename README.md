@@ -1,8 +1,8 @@
 # EF Core 10 financial-report benchmark
 
-Version 0.1.0 Â· [MIT license](LICENSE) Â· [Source and measurement download](https://github.com/pouriajamali/efcore-report-benchmark/releases/tag/v0.1.0)
+Maintained by [Pouria Jamali](https://github.com/pouriajamali) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
-[![Build and verify recorded evidence](https://github.com/pouriajamali/efcore-report-benchmark/actions/workflows/verify.yml/badge.svg)](https://github.com/pouriajamali/efcore-report-benchmark/actions/workflows/verify.yml)
+Version 0.1.0 Â· [MIT license](LICENSE) Â· [Source and measurement download](https://github.com/pouriajamali/efcore-report-benchmark/releases/tag/v0.1.0)
 
 ![Query-scoped design](figures/article-cover-v2.png)
 
@@ -109,3 +109,5 @@ experiment and separate query-scoped check were executed on the documented Windo
 Useful entry points: [report and harness](Benchmark/Program.cs),
 [raw observations](results/samples.csv), [complete summary](results/summary.csv),
 [actual plans](results/plans), and [seed](seed.sql).
+
+GitHub Actions is disabled. Workflow links describe earlier runs or configuration. Use the local checks above for this revision.
